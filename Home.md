@@ -1,4 +1,3 @@
-
 ## Built-in support:
 
 - [EJS](https://github.com/visionmedia/ejs)
@@ -15,4 +14,4 @@
 
 [Search on npm](https://www.npmjs.org/search?q=mincerplugin) - packages with keyword `mincerplugin`
 
-[How to create addon]
+[[How to create addon]]
