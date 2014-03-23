@@ -10,7 +10,7 @@
 - [Handlebars](https://github.com/wycats/handlebars.js/) (JST)
 - [UglifyJS2](https://github.com/mishoo/UglifyJS) _with sourcemaps_ - js uglifier
 - [CSSWring](https://github.com/hail2u/node-csswring) _with sourcemaps_ - css compressor
-- [CSSO](https://github.com/mishoo/UglifyJS) - advanced css compressor, but without sourcemaps
+- [CSSO](https://github.com/css/csso) - advanced css compressor, but without sourcemaps
 
 ## Addons
 
