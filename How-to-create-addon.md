@@ -18,8 +18,6 @@ Here is example of code, that adds JSX engine support:
 ```javascript
 'use strict';
 
-var jsx;
-
 module.exports = function addJsxEngine(Mincer) {
   var jsx;
 
