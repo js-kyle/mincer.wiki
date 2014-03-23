@@ -22,7 +22,7 @@ module.exports = function addJsxEngine(Mincer, jsx) {
 
   var JsxEngine = Mincer.JsxEngine = function JsxEngine() {
     Mincer.Template.apply(this, arguments);
-    jsx = jsx || Mincer.Template.libs.jsx || require('react-tools')
+    jsx = jsx || Mincer.Template.libs.jsx || require('react-tools');
   };
 
   require('util').inherits(JsxEngine, Mincer.Template);
