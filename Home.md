@@ -12,5 +12,5 @@
 
 ## Addons
 
-- [Search on npm](https://www.npmjs.org/search?q=mincerplugin) - packages with keyword `mincerplugin`
+- [Search on npm](https://www.npmjs.org/browse/keyword/mincer-contrib) - by keyword `mincer-contrib`
 - [[How to create addon]]
