@@ -20,11 +20,12 @@ Here is example of code, that adds JSX engine support:
 
 var jsx;
 
-module.exports = function addEngine(Mincer) {
+module.exports = function addJsxEngine(Mincer) {
+  var jsx;
 
   var JsxEngine = Mincer.JsxEngine = function JsxEngine() {
     Mincer.Template.apply(this, arguments);
-    jsx = jsx || Template.libs.jsx || require('react-tools')
+    jsx = jsx || Mincer.Template.libs.jsx || require('react-tools')
   };
 
   require('util').inherits(JsxEngine, Mincer.Template);
@@ -35,7 +36,7 @@ module.exports = function addEngine(Mincer) {
 
   Mincer.registerEngine('.jsx', Mincer.JsxEngine);
 
-}
+};
 ```
 
 You just need to create `node.js` package.
