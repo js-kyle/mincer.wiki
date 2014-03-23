@@ -18,8 +18,7 @@ Here is example of code, that adds JSX engine support:
 ```javascript
 'use strict';
 
-module.exports = function addJsxEngine(Mincer) {
-  var jsx;
+module.exports = function addJsxEngine(Mincer, jsx) {
 
   var JsxEngine = Mincer.JsxEngine = function JsxEngine() {
     Mincer.Template.apply(this, arguments);
