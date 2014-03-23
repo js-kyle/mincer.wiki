@@ -18,6 +18,8 @@ Here is example of code, that adds JSX engine support:
 ```javascript
 'use strict';
 
+// Second param is not mandatory, used only to force specific
+// module version when nested dependencies cause conflict.
 module.exports = function addJsxEngine(Mincer, jsx) {
 
   var JsxEngine = Mincer.JsxEngine = function JsxEngine() {
