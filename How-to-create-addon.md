@@ -38,7 +38,7 @@ module.exports = function addJsxEngine(Mincer, jsx) {
 };
 ```
 
-You just need to create `node.js` package.
+You just need to create `node.js` package. See [complete result](https://github.com/frantic/mincer-jsx).
 
 ### Memo
 
