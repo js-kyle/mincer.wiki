@@ -2,7 +2,7 @@ Addons are often used to add specific engines support. See instructions below to
 
 ### Intergation
 
-If you create addon package with standard interface, please add `mincerplugin` to keywords of you `package.json`. That will help to search.
+If you create addon package with standard interface, please add `mincer-contrib` to keywords of you `package.json`. That will help to search.
 
 We strongly reccommend to provide this interface for init:
 
@@ -42,6 +42,6 @@ You just need to create `node.js` package.
 
 - don't forget to add `README.md` with usage examples
 - for `package.json`
-  - add `mincerplugin` to keywords
+  - add `mincer-contrib` to keywords
   - add `peerDependency` if you need it
 - add tests if possible
