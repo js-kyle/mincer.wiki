@@ -31,6 +31,13 @@ module.exports = function addJsxEngine(Mincer, jsx) {
 
   JsxEngine.prototype.evaluate = function evaluate(/*context, locals*/) {
      this.data = jsx.transform(this.data);
+
+     // If your engine provides source map, put it here
+     // 1. If internal paths exists on source map, those must be RELATIVE to
+     //    current asset folder. Usually, that's ok.
+     // 2. Map propetry `sourceContent` must be filled. If not - fill manually.
+
+     // this.map = <your_sourcemap>
   };
 
   Mincer.registerEngine('.jsx', Mincer.JsxEngine);
