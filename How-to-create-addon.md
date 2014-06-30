@@ -1,6 +1,6 @@
 Addons are often used to add specific engines support. See instructions below to create your own.
 
-### Intergation
+### Integration
 
 If you create addon package with standard interface, please add `mincer-contrib` to keywords of you `package.json`. That will help to search.
 
