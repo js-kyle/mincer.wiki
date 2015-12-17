@@ -4,7 +4,7 @@
 - [Stylus](https://github.com/learnboost/stylus) _with sourcemaps_
 - [LESS](http://lesscss.org/) _with sourcemaps_
 - [Sass](https://github.com/andrew/node-sass) _with sourcemaps_
-- [Autoprefixer](https://github.com/ai/autoprefixer) _with sourcemaps_ - automates adding browser vendor prefixes to css
+- [Autoprefixer](https://github.com/postcss/autoprefixer) _with sourcemaps_ - automates adding browser vendor prefixes to css
 - [CoffeeScript](http://coffeescript.org/) _with sourcemaps_
 - [Jade](https://github.com/visionmedia/jade/) (JST)
 - [Handlebars](https://github.com/wycats/handlebars.js/) (JST)
